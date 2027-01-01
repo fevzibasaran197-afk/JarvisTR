@@ -2,5 +2,5 @@
 <resources>
     <string name="app_name">Jarvis TR</string>
     <string name="accessibility_service_label">Jarvis TR Ekran Kontrolü</string>
-    <string name="accessibility_service_description">Jarvis'in sesli komutlarla uygulamaları açması, ekranı okuması, arama çubuklarına yazı yazması ve butonlara dokunması için bu izin gereklidir.</string>
+    <string name="accessibility_service_description">Jarvis\'in sesli komutlarla uygulamaları açması, ekranı okuması, arama çubuklarına yazı yazması ve butonlara dokunması için bu izin gereklidir.</string>
 </resources>
